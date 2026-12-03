@@ -25,60 +25,73 @@
             display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; z-index: 1000; border-bottom: 1px solid rgba(0,0,0,0.05);
         }
         .nav-logo { font-family: 'Bodoni Moda', serif; font-size: 1.1rem; font-weight: 700; text-decoration: none; color: var(--black); letter-spacing: 2px; text-transform: uppercase; }
-        .nav-links a { margin-left: 30px; text-decoration: none; color: var(--black); font-size: 0.8rem; text-transform: uppercase; font-weight: 500; letter-spacing: 1px; transition: color 0.3s; }
+        .nav-links a { margin-left: 28px; text-decoration: none; color: var(--black); font-size: 0.78rem; text-transform: uppercase; font-weight: 500; letter-spacing: 1px; transition: color 0.3s; }
         .nav-links a:hover { color: var(--gold); }
 
         /* HERO */
         .hero {
-            height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+            min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
             background-color: var(--black);
             background-image:
                 radial-gradient(circle at 18% 28%, rgba(179,139,89,0.38), transparent 42%),
                 radial-gradient(circle at 82% 72%, rgba(179,139,89,0.22), transparent 48%),
                 repeating-linear-gradient(135deg, rgba(255,255,255,0.03) 0 2px, transparent 2px 28px),
                 linear-gradient(135deg, #1a1a1a, #2b2420);
-            background-size: cover; background-position: center;
-            color: var(--white); padding: 0 20px;
+            color: var(--white); padding: 100px 20px 60px;
         }
-        .hero-subtitle { font-size: 1rem; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 20px; animation: fadeInDown 1s ease; font-weight: 400; }
-        .hero-title { font-family: 'Bodoni Moda', serif; font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.2; text-transform: uppercase; margin-bottom: 30px; animation: fadeInUp 1s ease; }
-        .hero-tag { font-family: 'Bodoni Moda', serif; font-style: italic; color: var(--gold); font-size: 1.3rem; margin-bottom: 40px; animation: fadeIn 1.5s ease; }
+        .hero-subtitle { font-size: 0.95rem; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 20px; animation: fadeInDown 1s ease; font-weight: 400; }
+        .hero-title { font-family: 'Bodoni Moda', serif; font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.2; text-transform: uppercase; margin-bottom: 25px; animation: fadeInUp 1s ease; }
+        .hero-tag { font-family: 'Bodoni Moda', serif; font-style: italic; color: var(--gold); font-size: 1.3rem; margin-bottom: 35px; animation: fadeIn 1.5s ease; }
         .hero-btn {
             padding: 15px 40px; border: 1px solid var(--white); color: var(--white); text-decoration: none;
             text-transform: uppercase; letter-spacing: 2px; font-size: 0.85rem; transition: 0.4s; animation: fadeIn 2s ease;
         }
         .hero-btn:hover { background: var(--white); color: var(--black); }
 
-        section { padding: 120px 10%; }
-        .section-header { text-align: center; margin-bottom: 80px; }
-        .section-header h2 { font-family: 'Bodoni Moda', serif; font-size: 3rem; text-transform: uppercase; letter-spacing: 2px; }
-        .section-header p { color: var(--gold); font-style: italic; font-family: 'Bodoni Moda', serif; font-size: 1.2rem; }
+        section { padding: 105px 10%; }
+        .section-header { text-align: center; margin-bottom: 65px; }
+        .section-header h2 { font-family: 'Bodoni Moda', serif; font-size: 2.8rem; text-transform: uppercase; letter-spacing: 2px; }
+        .section-header p { color: var(--gold); font-style: italic; font-family: 'Bodoni Moda', serif; font-size: 1.2rem; margin-top: 8px; }
 
         /* CITATION */
-        .mindset-quote { text-align: center; padding: 0 10% 80px 10%; margin-top: -40px; }
-        .mindset-quote p { font-family: 'Bodoni Moda', serif; font-size: 2rem; color: var(--gold); font-style: italic; line-height: 1.4; }
-        .mindset-quote span { display: block; margin-top: 15px; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; color: var(--gray); font-family: 'Montserrat', sans-serif; font-style: normal; }
+        .mindset-quote { text-align: center; padding: 0 5% 65px; }
+        .mindset-quote p { font-family: 'Bodoni Moda', serif; font-size: 1.85rem; color: var(--gold); font-style: italic; line-height: 1.4; }
+        .mindset-quote span { display: block; margin-top: 12px; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 2px; color: var(--gray); }
 
-        /* CARDS */
-        .synergy-container { display: flex; gap: 30px; flex-wrap: wrap; margin-top: 20px; }
+        /* SYNERGIE CARDS */
+        .synergy-container { display: flex; gap: 30px; flex-wrap: wrap; }
         .syn-card {
-            flex: 1; min-width: 300px; background: var(--white); padding: 50px; border: 1px solid var(--light-gray);
-            position: relative; overflow: hidden; transition: all 0.5s ease; cursor: default;
+            flex: 1; min-width: 300px; background: var(--white); padding: 45px; border: 1px solid var(--light-gray);
+            position: relative; overflow: hidden; transition: all 0.45s ease;
         }
         .syn-card::before {
             content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%;
             background: var(--black); transform: translateY(100%); transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1); z-index: 0;
         }
         .syn-card:hover::before { transform: translateY(0); }
-        .syn-card * { position: relative; z-index: 1; transition: color 0.4s ease; }
+        .syn-card * { position: relative; z-index: 1; transition: color 0.35s ease; }
         .syn-card:hover * { color: var(--white) !important; }
-        .syn-card h3 { font-family: 'Bodoni Moda', serif; font-size: 1.8rem; margin-bottom: 25px; color: var(--black); border-bottom: 2px solid var(--gold); display: inline-block; padding-bottom: 10px; }
-        .syn-card ul { list-style: none; margin-top: 20px; }
-        .syn-card li { margin-bottom: 15px; font-size: 0.95rem; line-height: 1.6; color: var(--gray); padding-left: 20px; position: relative; }
+        .syn-card h3 { font-family: 'Bodoni Moda', serif; font-size: 1.7rem; margin-bottom: 18px; color: var(--black); border-bottom: 2px solid var(--gold); display: inline-block; padding-bottom: 8px; }
+        .syn-card ul { list-style: none; margin-top: 15px; }
+        .syn-card li { margin-bottom: 14px; font-size: 0.95rem; line-height: 1.65; color: var(--gray); padding-left: 20px; position: relative; }
         .syn-card li::before { content: '✦'; position: absolute; left: 0; color: var(--gold); font-size: 0.8rem; top: 2px; }
 
+        /* PROJETS CLÉS */
+        .projects-section { background: var(--white); }
+        .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; }
+        .project-card {
+            background: var(--off-white); border: 1px solid var(--light-gray); border-top: 3px solid var(--gold);
+            padding: 32px; transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex; flex-direction: column; justify-content: space-between;
+        }
+        .project-card:hover { transform: translateY(-5px); box-shadow: 0 12px 26px rgba(26, 26, 26, 0.06); }
+        .project-tag { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: var(--gold); margin-bottom: 10px; }
+        .project-card h3 { font-family: 'Bodoni Moda', serif; font-size: 1.4rem; color: var(--black); margin-bottom: 12px; }
+        .project-card p { font-size: 0.93rem; color: var(--gray); line-height: 1.65; margin-bottom: 18px; }
+        .project-stack { font-size: 0.78rem; font-weight: 600; color: var(--black); background: var(--white); padding: 10px 12px; border-left: 2px solid var(--gold); }
+
         /* MATCH OFFRE */
-        .match-section { background: var(--white); }
+        .match-section { background: var(--off-white); }
         .match-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 40px; max-width: 1100px; margin: 0 auto; }
         .match-item { border-left: 2px solid var(--gold); padding: 10px 0 10px 25px; }
         .match-item h4 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px; color: var(--gold); font-weight: 700; margin-bottom: 5px; }
@@ -86,50 +99,49 @@
         .match-item p strong { color: var(--black); }
 
         /* MISSIONS EDITORIAL */
-        .editorial-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
-        .ed-text h3 { font-family: 'Bodoni Moda', serif; font-size: 1.8rem; margin-top: 30px; margin-bottom: 10px; color: var(--black); }
-        .ed-text h4 { font-size: 0.8rem; text-transform: uppercase; color: var(--gold); letter-spacing: 2px; margin-bottom: 10px; font-weight: 700; }
-        .ed-text p { margin-bottom: 25px; font-size: 1rem; color: var(--gray); line-height: 1.8; }
-        .ed-text p.drop-cap::first-letter { float: left; font-family: 'Bodoni Moda', serif; font-size: 4.5rem; line-height: 0.8; padding-right: 15px; color: var(--gold); }
+        .editorial-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; }
+        .ed-text h3 { font-family: 'Bodoni Moda', serif; font-size: 1.7rem; margin-top: 25px; margin-bottom: 8px; color: var(--black); }
+        .ed-text h4 { font-size: 0.8rem; text-transform: uppercase; color: var(--gold); letter-spacing: 2px; margin-bottom: 8px; font-weight: 700; }
+        .ed-text p { margin-bottom: 20px; font-size: 0.98rem; color: var(--gray); line-height: 1.8; }
 
         .image-coupole {
             background-color: var(--light-gray);
-            background-image: url('photo-samia.jpg'), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 600'%3E%3Crect width='400' height='600' fill='%23e8e4df'/%3E%3Cpath d='M150 230 C150 130 250 130 250 230' fill='none' stroke='%23b38b59' stroke-width='10'/%3E%3Crect x='95' y='220' width='210' height='260' fill='%231a1a1a'/%3E%3Ctext x='200' y='360' font-family='serif' font-size='54' font-style='italic' fill='%23b38b59' text-anchor='middle'%3E-70%25%3C/text%3E%3Ctext x='200' y='410' font-family='sans-serif' font-size='14' letter-spacing='4' fill='%23ffffff' text-anchor='middle'%3EVENTES PRIVEES%3C/text%3E%3C/svg%3E");
+            background-image: url('photo-samia.jpg');
             background-size: cover; background-position: center; background-repeat: no-repeat;
-            height: 750px; width: 100%;
+            height: 620px; width: 100%;
             box-shadow: -20px 20px 0px var(--off-white), -20px 20px 0px 1px var(--light-gray);
         }
 
         /* RECOS */
         .values-section { background: var(--black); color: var(--white); text-align: center; }
-        .values-section h2 { font-family: 'Bodoni Moda', serif; font-size: 3rem; margin-bottom: 20px; }
-        .values-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-top: 50px; }
-        .value-card { border: 1px solid rgba(255,255,255,0.2); padding: 40px; transition: 0.3s; background: rgba(255,255,255,0.03); }
+        .values-section h2 { font-family: 'Bodoni Moda', serif; font-size: 2.8rem; margin-bottom: 15px; }
+        .values-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 35px; margin-top: 45px; }
+        .value-card { border: 1px solid rgba(255,255,255,0.2); padding: 35px; transition: 0.3s; background: rgba(255,255,255,0.03); }
         .value-card:hover { border-color: var(--gold); transform: translateY(-5px); }
-        .value-card p { font-family: 'Bodoni Moda', serif; font-size: 1.2rem; font-style: italic; line-height: 1.6; margin-bottom: 20px; }
-        .value-card h4 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 2px; color: var(--gold); }
+        .value-card p { font-family: 'Bodoni Moda', serif; font-size: 1.15rem; font-style: italic; line-height: 1.6; margin-bottom: 18px; }
+        .value-card h4 { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 2px; color: var(--gold); }
 
         /* CONTACT */
         .contact-section { background: var(--white); text-align: center; }
-        .contact-info { display: flex; justify-content: center; gap: 40px; margin-bottom: 40px; flex-wrap: wrap; }
+        .contact-info { display: flex; justify-content: center; gap: 25px; margin-bottom: 40px; flex-wrap: wrap; }
         .contact-info a {
-            font-size: 1.1rem; font-weight: 500; color: var(--black); text-decoration: none;
-            padding: 15px 30px; border: 1px solid var(--light-gray); border-radius: 50px; transition: 0.3s;
+            font-size: 1rem; font-weight: 500; color: var(--black); text-decoration: none;
+            padding: 14px 28px; border: 1px solid var(--light-gray); border-radius: 50px; transition: 0.3s;
         }
         .contact-info a:hover { border-color: var(--black); background: var(--off-white); }
-        .contact-info span { color: var(--gold); margin-right: 10px; }
+        .contact-info span { color: var(--gold); margin-right: 8px; }
 
-        .download-box { margin-top: 40px; padding: 60px; background: var(--off-white); border: 1px dashed var(--gray); }
+        .download-box { margin-top: 30px; padding: 50px; background: var(--off-white); border: 1px dashed var(--gray); }
         .btn-download {
-            display: inline-block; padding: 15px 30px; background: var(--black); color: var(--white);
+            display: inline-block; padding: 14px 28px; background: var(--black); color: var(--white);
             text-transform: uppercase; font-weight: 600; letter-spacing: 2px; text-decoration: none;
-            transition: 0.4s; border: 1px solid var(--black); font-size: 0.85rem;
+            transition: 0.3s; border: 1px solid var(--black); font-size: 0.82rem;
         }
         .btn-download:hover { background: transparent; color: var(--black); }
         .btn-outline { background: transparent; color: var(--black); }
         .btn-outline:hover { background: var(--black); color: var(--white); }
 
-        .reveal { opacity: 0; transform: translateY(50px); transition: all 0.8s ease-out; }
+        .reveal { opacity: 0; transform: translateY(35px); transition: all 0.7s ease-out; }
         .reveal.active { opacity: 1; transform: translateY(0); }
         @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
         @keyframes fadeInDown { from { opacity: 0; transform: translateY(-30px); } to { opacity: 1; transform: translateY(0); } }
@@ -137,10 +149,10 @@
 
         @media (max-width: 900px) {
             .nav-links { display: none; }
-            section { padding: 80px 6%; }
+            section { padding: 75px 6%; }
             .editorial-grid, .match-grid { grid-template-columns: 1fr; gap: 30px; }
-            .image-coupole { height: 350px; }
-            .syn-card { padding: 30px; }
+            .image-coupole { height: 340px; }
+            .syn-card, .project-card { padding: 28px; }
             .mindset-quote p { font-size: 1.4rem; }
             .section-header h2, .values-section h2 { font-size: 2rem; }
             .download-box { padding: 30px 20px; }
@@ -152,8 +164,9 @@
     <nav>
         <a href="#" class="nav-logo">Samia Said Hassani</a>
         <div class="nav-links">
-            <a href="#synergie">Mon profil</a>
-            <a href="#match">Vos besoins</a>
+            <a href="#synergie">Profil</a>
+            <a href="#projets">Projets</a>
+            <a href="#match">Adéquation</a>
             <a href="#missions">Parcours</a>
             <a href="#engagements">Recommandations</a>
             <a href="#contact">Contact</a>
@@ -161,39 +174,84 @@
     </nav>
 
     <header class="hero">
-        <p class="hero-subtitle">M2 Data Science Paris-Saclay — 1,5 an d'expérience</p>
+        <p class="hero-subtitle">M2 Statistique &amp; Data Science — Paris-Saclay</p>
         <h1 class="hero-title">Data Scientist</h1>
         <p class="hero-tag">Candidature · Showroomprivé · Équipe Data Science</p>
-        <a href="#synergie" class="hero-btn">Découvrir mon profil</a>
+        <a href="#projets" class="hero-btn">Découvrir mes projets</a>
     </header>
 
     <section id="synergie" class="reveal">
         <div class="mindset-quote">
-            <p>"Transformer un enjeu business en modèle de Machine Learning utile, fiable et utilisé au quotidien."</p>
-            <span>— C'est l'état d'esprit de ma démarche</span>
+            <p>"Transformer un enjeu business en modèle ou outil data fiable, lisible et utile au quotidien."</p>
+            <span>— Samia Said Hassani</span>
         </div>
 
         <div class="synergy-container">
             <div class="syn-card">
                 <h3>Ce que je vous apporte</h3>
-                <p style="color: var(--gray); margin-bottom: 20px;">Opérationnelle rapidement grâce à mon socle technique (Python, SQL) et à mon expérience Retail :</p>
+                <p style="color: var(--gray); margin-bottom: 18px;">Une base solide en statistiques, Python et SQL, éprouvée sur des données retail et métier :</p>
                 <ul>
-                    <li><strong>Modélisation & Stocks :</strong> J'ai développé aux Galeries Lafayette un modèle de classification (LightGBM) pour anticiper les invendus et aider les équipes à mieux gérer leurs stocks. Un sujet très proche de la logique des ventes limitées dans le temps.</li>
-                    <li><strong>Automatisation End-to-End :</strong> Chez Orange, j'ai conçu de A à Z un outil Python / PostgreSQL / Streamlit qui a généré 140 k€ d'économies par mois.</li>
-                    <li><strong>Suivi & qualité :</strong> Conception d'un outil de monitoring pour contrôler la qualité des données et détecter les anomalies.</li>
-                    <li><strong>Pédagogie :</strong> Dashboards Power BI, interfaces Streamlit et soutien scolaire en maths depuis 2022 : j'ai l'habitude de rendre des sujets complexes clairs.</li>
+                    <li><strong>Machine Learning Retail :</strong> Modélisation de classification (Random Forest, exploration LightGBM) sur les articles à ventes nulles avant les soldes aux Galeries Lafayette.</li>
+                    <li><strong>SQL &amp; BigQuery :</strong> Requêtage, préparation de données et analyse sur de larges volumes dans l'univers du retail.</li>
+                    <li><strong>Automatisation End-to-End :</strong> Développement d'un outil Python / PostgreSQL / Streamlit chez Orange pour fiabiliser un traitement manuel récurrent.</li>
+                    <li><strong>Restitution pédagogique :</strong> Capacité à expliquer des résultats techniques aux équipes métier sans jargon inutile.</li>
                 </ul>
             </div>
 
             <div class="syn-card">
                 <h3>Ce que je souhaite approfondir</h3>
-                <p style="color: var(--gray); margin-bottom: 20px;">Je vois ce poste comme l'occasion de passer à l'échelle d'une grande équipe Data Science e-commerce :</p>
+                <p style="color: var(--gray); margin-bottom: 18px;">Rejoindre Showroomprivé pour monter en puissance sur les enjeux e-commerce et production :</p>
                 <ul>
-                    <li><strong>Mise en production :</strong> Industrialiser des pipelines et des modèles, avec une équipe qui a l'habitude de le faire.</li>
-                    <li><strong>Suivi des modèles en production :</strong> Monitoring des performances, détection de dérive, réentraînement.</li>
-                    <li><strong>Boîte à outils ML :</strong> Aller plus loin en deep learning (TensorFlow) et appliquer toute la palette d'algorithmes à des cas d'usage à fort enjeu business.</li>
-                    <li><strong>Un e-commerce à grande échelle :</strong> 21 millions de membres et des ventes événementielles : un terrain de jeu idéal pour la donnée.</li>
+                    <li><strong>Mise en production :</strong> Industrialiser des pipelines et modèles sur des cas d'usage e-commerce à fort volume.</li>
+                    <li><strong>Suivi des performances :</strong> Suivre les modèles en production et faire évoluer leur pertinence dans le temps.</li>
+                    <li><strong>Modélisation avancée :</strong> Approfondir les méthodes d'ensemble, l'optimisation de seuils et les modèles prédictifs.</li>
+                    <li><strong>Dynamique des ventes événementielles :</strong> S'adapter à des cycles commerciaux rapides et des catalogues variés.</li>
                 </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projets" class="projects-section reveal">
+        <div class="section-header">
+            <h2>Projets Clés</h2>
+            <p>Des réalisations concrètes en alternance et en stage, du besoin métier au livrable</p>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <div>
+                    <div class="project-tag">Data Science · Retail</div>
+                    <h3>Prévision des Articles à Ventes Nulles</h3>
+                    <p>Construction d'un jeu de données depuis BigQuery, target encoding, gestion du déséquilibre des classes et modélisation Random Forest (pistes LightGBM et seuil de décision) pour anticiper les invendus avant soldes.</p>
+                </div>
+                <div class="project-stack">Python · scikit-learn · BigQuery · SQL</div>
+            </div>
+
+            <div class="project-card">
+                <div>
+                    <div class="project-tag">Automatisation &amp; Outil Métier</div>
+                    <h3>Traitement Automatisé des Réclamations</h3>
+                    <p>Conception d'une application de bout en bout remplaçant un processus manuel : import/contrôle des fichiers, règles métier SQL, base relationnelle, archivage et exports Excel synthétiques.</p>
+                </div>
+                <div class="project-stack">Python · PostgreSQL · Streamlit · SQL</div>
+            </div>
+
+            <div class="project-card">
+                <div>
+                    <div class="project-tag">Monitoring &amp; Alerting</div>
+                    <h3>Suivi Qualité &amp; Application MyData Monitoring</h3>
+                    <p>Suivi quotidien d'une vingtaine de KPI via Z-score sur historique glissant et création d'une interface Streamlit d'envoi d'alertes HTML pour prévenir les équipes métier en cas de retard ou d'anomalie.</p>
+                </div>
+                <div class="project-stack">Power BI · DAX · Python · Streamlit</div>
+            </div>
+
+            <div class="project-card">
+                <div>
+                    <div class="project-tag">BI &amp; Gouvernance</div>
+                    <h3>Analyse Géographique &amp; Gouvernance d'Accès</h3>
+                    <p>Création d'un rapport de suivi des ventes par code postal (comparaisons N-1, RLS) et d'un tableau de bord de conformité des accès Power BI alimenté via API REST et notebook.</p>
+                </div>
+                <div class="project-stack">Power BI · Power Query · Fabric · SQL</div>
             </div>
         </div>
     </section>
@@ -207,35 +265,35 @@
         <div class="match-grid reveal">
             <div class="match-item">
                 <h4>Formation Bac+5</h4>
-                <p><strong>Master Ingénierie Statistique, Actuariat et Data Science</strong> — Paris-Saclay (2024-2026).</p>
+                <p><strong>Master Ingénierie Statistique, Actuariat et Data Science</strong> — Université Paris-Saclay (2024–2026).</p>
             </div>
             <div class="match-item">
                 <h4>Expérience sur un poste similaire</h4>
-                <p><strong>1,5 an</strong> en Data Analyse et Data Science : Orange (6 mois) puis Galeries Lafayette (1 an).</p>
+                <p><strong>1 an d'alternance</strong> (Galeries Lafayette) et <strong>5 mois de stage</strong> (Orange) en Data / Data Science.</p>
             </div>
             <div class="match-item">
-                <h4>Python & librairies data</h4>
-                <p><strong>pandas, NumPy, scikit-learn, LightGBM, Streamlit</strong> au quotidien sur des projets réels.</p>
+                <h4>Python &amp; librairies data</h4>
+                <p><strong>pandas, NumPy, scikit-learn, Streamlit</strong> utilisés sur des projets concrets.</p>
             </div>
             <div class="match-item">
-                <h4>SQL & grands volumes</h4>
-                <p><strong>PostgreSQL</strong> : jointures, agrégats, CTE, sur de gros volumes de données d'achat.</p>
+                <h4>SQL &amp; grands volumes</h4>
+                <p><strong>BigQuery</strong> et <strong>PostgreSQL</strong> : requêtes, jointures et agrégations sur de gros volumes.</p>
             </div>
             <div class="match-item">
                 <h4>Algorithmes de Machine Learning</h4>
-                <p>Supervisé, non supervisé, méthodes d'ensemble (<strong>boosting, XGBoost</strong>), SVM, séries temporelles. Projet d'anticipation des invendus en <strong>LightGBM</strong>.</p>
+                <p>Classification, méthodes d'ensemble (Random Forest), séries temporelles et analyse exploratoire.</p>
             </div>
             <div class="match-item">
                 <h4>Environnement Cloud</h4>
-                <p><strong>Google Cloud Platform</strong> et Git utilisés aux Galeries Lafayette.</p>
+                <p><strong>Google Cloud Platform</strong> (BigQuery) et versioning Git pratiqués en entreprise.</p>
             </div>
             <div class="match-item">
                 <h4>Du besoin business au modèle</h4>
-                <p>Recueil du besoin avec les équipes métiers (acheteurs, gestionnaires, rémunération) et traduction en solution data.</p>
+                <p>Cadrage avec les équipes métier, construction des variables et restitution des résultats.</p>
             </div>
             <div class="match-item">
                 <h4>Présenter avec pédagogie</h4>
-                <p>Dashboards, interfaces simples, documentation claire et <strong>enseignement des maths</strong> depuis 2022.</p>
+                <p>Vulgarisation des indicateurs et des modèles auprès d'interlocuteurs non techniques.</p>
             </div>
         </div>
     </section>
@@ -245,27 +303,27 @@
             <div class="image-coupole"></div>
 
             <div class="ed-text">
-                <h2 style="font-family: 'Bodoni Moda', serif; font-size: 2.5rem; margin-bottom: 30px;">Mes expériences et diplômes</h2>
-                <p class="drop-cap">Mon parcours est guidé par une volonté constante de relier la complexité technique à la réalité du terrain et de l'utilisateur final.</p>
+                <h2 style="font-family: 'Bodoni Moda', serif; font-size: 2.4rem; margin-bottom: 25px;">Mes expériences et diplômes</h2>
+                <p>Mon parcours allie statistiques, manipulation de données et développement d'outils concrets au service des équipes métier.</p>
 
-                <h4>Data Scientist Junior</h4>
-                <h3>Orange France — 6 mois</h3>
-                <p>J'ai mené à bien un projet stratégique : la création d'un outil complet (Python, Streamlit, PostgreSQL) pour automatiser un processus manuel critique. Résultat : une forte réduction des anomalies de facturation et 140 k€ d'économies par mois.</p>
+                <h4>Data Scientist / Analyst — Alternance</h4>
+                <h3>Galeries Lafayette (Sept. 2025 – Sept. 2026)</h3>
+                <p>Travail sur la qualité de données, le suivi de KPI, la visualisation et un projet de classification sur les articles à ventes nulles avant soldes (SQL / BigQuery, Python, Power BI).</p>
 
-                <h4>Data Scientist / Analyst</h4>
-                <h3>Galeries Lafayette — 1 an</h3>
-                <p>Au cœur du Retail, j'ai développé un modèle de classification LightGBM pour anticiper les invendus, conçu un outil de monitoring de la qualité des données et construit des dashboards Power BI avec les équipes métiers (SQL, Python, GCP).</p>
+                <h4>Data Scientist — Stage</h4>
+                <h3>Orange France (Févr. 2025 – Juil. 2025)</h3>
+                <p>Développement d'un outil automatisé de traitement des réclamations en Python, PostgreSQL et Streamlit, avec règles métier SQL et exports structurés.</p>
 
-                <h4>Master Data Science</h4>
-                <h3>Université Paris-Saclay</h3>
-                <p>Un socle académique solide (Master Ingénierie Statistique, Actuariat et Data Science) : apprentissage automatique, statistiques inférentielles, séries temporelles et requêtage de bases de données.</p>
+                <h4>Formation</h4>
+                <h3>Master ISADS — Université Paris-Saclay</h3>
+                <p>Spécialisation en statistique appliquée, modélisation, apprentissage automatique et traitement des données.</p>
             </div>
         </div>
     </section>
 
     <section id="engagements" class="values-section reveal">
-        <h2>Un Impact Prouvé</h2>
-        <p style="max-width: 700px; margin: 0 auto; color: #ccc; margin-bottom: 50px;">Ce que disent les managers avec qui j'ai collaboré.</p>
+        <h2>Recommandations</h2>
+        <p style="max-width: 700px; margin: 0 auto; color: #ccc; margin-bottom: 45px;">Retours de managers sur mon autonomie, ma rigueur et ma capacité à livrer des outils utiles.</p>
 
         <div class="values-grid">
             <div class="value-card">
@@ -275,15 +333,15 @@
 
             <div class="value-card">
                 <p>« Qualité irréprochable de son travail, rigueur d'organisation [...] Elle s'est distinguée par sa polyvalence et une remarquable montée en compétences. »</p>
-                <h4>— B. Majcherczak, Responsable DATA OPS, Galeries Lafayette</h4>
+                <h4>— B. Majcherczak, Responsable Data Ops, Galeries Lafayette</h4>
             </div>
         </div>
     </section>
 
     <section id="contact" class="contact-section">
         <div class="section-header reveal">
-            <h2>Prête à vous rejoindre</h2>
-            <p>Dans l'attente d'échanger avec la Head of Data Science et l'équipe sur vos projets.</p>
+            <h2>Échangeons</h2>
+            <p>Disponible pour discuter de vos enjeux Data Science chez Showroomprivé.</p>
         </div>
 
         <div class="contact-info reveal">
@@ -293,13 +351,13 @@
         </div>
 
         <div class="download-box reveal">
-            <h3 style="font-family: 'Bodoni Moda', serif; font-size: 2rem; margin-bottom: 15px;">Dossier de Candidature</h3>
-            <p style="color: var(--gray); margin-bottom: 25px;">Consultez mon CV et mes recommandations certifiées.</p>
+            <h3 style="font-family: 'Bodoni Moda', serif; font-size: 1.9rem; margin-bottom: 12px;">Dossier de Candidature</h3>
+            <p style="color: var(--gray); margin-bottom: 25px;">CV et lettres de recommandation.</p>
 
             <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
                 <a href="CV_Samia_DS.pdf" target="_blank" class="btn-download">Mon CV (PDF)</a>
-                <a href="Lettre Reco SSH.pdf" target="_blank" class="btn-download btn-outline">Lettre Galeries Lafayette</a>
-                <a href="Lettre de recommandation Samia.pdf" target="_blank" class="btn-download btn-outline">Lettre Orange</a>
+                <a href="Lettre_Reco_Galeries_Lafayette.pdf" target="_blank" class="btn-download btn-outline">Lettre Galeries Lafayette</a>
+                <a href="Lettre_Recommandation_Orange.pdf" target="_blank" class="btn-download btn-outline">Lettre Orange</a>
             </div>
         </div>
     </section>
@@ -310,7 +368,7 @@
             for (var i = 0; i < reveals.length; i++) {
                 var windowHeight = window.innerHeight;
                 var elementTop = reveals[i].getBoundingClientRect().top;
-                if (elementTop < windowHeight - 100) {
+                if (elementTop < windowHeight - 80) {
                     reveals[i].classList.add("active");
                 }
             }
