@@ -106,10 +106,14 @@
 
         .image-coupole {
             background-color: var(--light-gray);
-            background-image: url('photo-samia.jpg');
-            background-size: cover; background-position: center; background-repeat: no-repeat;
             height: 620px; width: 100%;
+            overflow: hidden;
             box-shadow: -20px 20px 0px var(--off-white), -20px 20px 0px 1px var(--light-gray);
+        }
+        .image-coupole img {
+            width: 100%; height: 100%;
+            object-fit: cover; object-position: center;
+            display: block;
         }
 
         /* RECOS */
@@ -191,7 +195,7 @@
                 <h3>Ce que je vous apporte</h3>
                 <p style="color: var(--gray); margin-bottom: 18px;">Une base solide en statistiques, Python et SQL, éprouvée sur des données retail et métier :</p>
                 <ul>
-                    <li><strong>Machine Learning Retail :</strong> Modélisation de classification (Random Forest, exploration LightGBM) sur les articles à ventes nulles avant les soldes aux Galeries Lafayette.</li>
+                    <li><strong>Machine Learning Retail :</strong> Modélisation de classification (LightGBM, Random Forest) sur les articles à ventes nulles avant les soldes aux Galeries Lafayette.</li>
                     <li><strong>SQL &amp; BigQuery :</strong> Requêtage, préparation de données et analyse sur de larges volumes dans l'univers du retail.</li>
                     <li><strong>Automatisation End-to-End :</strong> Développement d'un outil Python / PostgreSQL / Streamlit chez Orange pour fiabiliser un traitement manuel récurrent.</li>
                     <li><strong>Restitution pédagogique :</strong> Capacité à expliquer des résultats techniques aux équipes métier sans jargon inutile.</li>
@@ -222,16 +226,16 @@
                 <div>
                     <div class="project-tag">Data Science · Retail</div>
                     <h3>Prévision des Articles à Ventes Nulles</h3>
-                    <p>Construction d'un jeu de données depuis BigQuery, target encoding, gestion du déséquilibre des classes et modélisation Random Forest (pistes LightGBM et seuil de décision) pour anticiper les invendus avant soldes.</p>
+                    <p>Construction d'un jeu de données depuis BigQuery, feature engineering, encodage catégoriel, gestion du déséquilibre des classes et modélisation (LightGBM, Random Forest) pour anticiper les invendus avant soldes.</p>
                 </div>
-                <div class="project-stack">Python · scikit-learn · BigQuery · SQL</div>
+                <div class="project-stack">Python · scikit-learn · LightGBM · BigQuery</div>
             </div>
 
             <div class="project-card">
                 <div>
                     <div class="project-tag">Automatisation &amp; Outil Métier</div>
                     <h3>Traitement Automatisé des Réclamations</h3>
-                    <p>Conception d'une application de bout en bout remplaçant un processus manuel : import/contrôle des fichiers, règles métier SQL, base relationnelle, archivage et exports Excel synthétiques.</p>
+                    <p>Conception d'une application de bout en bout remplaçant un processus manuel : import et contrôle des fichiers, règles métier SQL, base relationnelle, archivage et exports Excel synthétiques.</p>
                 </div>
                 <div class="project-stack">Python · PostgreSQL · Streamlit · SQL</div>
             </div>
@@ -281,7 +285,7 @@
             </div>
             <div class="match-item">
                 <h4>Algorithmes de Machine Learning</h4>
-                <p>Classification, méthodes d'ensemble (Random Forest), séries temporelles et analyse exploratoire.</p>
+                <p>Classification, méthodes d'ensemble (LightGBM, Random Forest, approches vues en Master), séries temporelles et analyse exploratoire.</p>
             </div>
             <div class="match-item">
                 <h4>Environnement Cloud</h4>
@@ -300,7 +304,9 @@
 
     <section id="missions">
         <div class="editorial-grid reveal">
-            <div class="image-coupole"></div>
+            <div class="image-coupole">
+                <img src="photo-samia.jpg" alt="Samia Said Hassani" onerror="this.style.display='none';">
+            </div>
 
             <div class="ed-text">
                 <h2 style="font-family: 'Bodoni Moda', serif; font-size: 2.4rem; margin-bottom: 25px;">Mes expériences et diplômes</h2>
@@ -316,7 +322,7 @@
 
                 <h4>Formation</h4>
                 <h3>Master ISADS — Université Paris-Saclay</h3>
-                <p>Spécialisation en statistique appliquée, modélisation, apprentissage automatique et traitement des données.</p>
+                <p>Spécialisation en statistique appliquée, modélisation, apprentissage automatique (dont méthodes d'ensemble) et traitement des données.</p>
             </div>
         </div>
     </section>
