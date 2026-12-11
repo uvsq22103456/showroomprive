@@ -108,10 +108,15 @@ display: flex; flex-direction: column; justify-content: space-between;
 
 .image-coupole {
 background-color: var(--light-gray);
-background-image: url('photo-samia.jpg'), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 600'%3E%3Crect width='400' height='600' fill='%23e8e4df'/%3E%3Cpath d='M150 230 C150 130 250 130 250 230' fill='none' stroke='%23b38b59' stroke-width='10'/%3E%3Crect x='95' y='220' width='210' height='260' fill='%231a1a1a'/%3E%3Ctext x='200' y='350' font-family='serif' font-size='36' font-style='italic' fill='%23b38b59' text-anchor='middle'%3EDATA %26 IA%3C/text%3E%3Ctext x='200' y='400' font-family='sans-serif' font-size='13' letter-spacing='4' fill='%23ffffff' text-anchor='middle'%3EGROUPE BPCE%3C/text%3E%3C/svg%3E");
-background-size: cover; background-position: center; background-repeat: no-repeat;
-height: 750px; width: 100%;
-box-shadow: -20px 20px 0px var(--off-white), -20px 20px 0px 1px var(--light-gray);
+background-image: url('photo-samia.jpg');
+background-size: cover;
+background-position: center top; /* Garde le visage bien cadré en haut */
+background-repeat: no-repeat;
+height: 450px; /* Plus compact pour une petite photo */
+max-width: 360px; /* Évite qu'elle s'étire trop en largeur */
+margin: 0 auto; /* Centre le cadre dans sa colonne */
+width: 100%;
+box-shadow: -15px 15px 0px var(--off-white), -15px 15px 0px 1px var(--light-gray);
 }
 
 /* RECOS */
